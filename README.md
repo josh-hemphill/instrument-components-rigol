@@ -1,19 +1,17 @@
 # Instrument Components Rigol drivers
 
-This source builds the **0.4.0-alpha.4** prerelease with the matching SDK. Physical hardware verification remains pending. [Alpha.4 integration and commissioning](https://github.com/josh-hemphill/instrument-components/blob/v0.4.0-alpha.4/docs/releases/0.4.0-alpha.4/INTEGRATION.md)
+**0.4.0-alpha.4** is published for Rust and .NET. Use the matching **0.4.0-alpha.4** Instrument Components SDK. Physical hardware verification remains pending.
 
-**0.4.0-alpha.3** is published for Rust and .NET. Use the matching Instrument
-Components SDK. Physical hardware verification is pending. [GitHub prerelease](https://github.com/josh-hemphill/instrument-components-rigol/releases/tag/driver-v0.4.0-alpha.3)
+[Driver prerelease](https://github.com/josh-hemphill/instrument-components-rigol/releases/tag/driver-v0.4.0-alpha.4) · [SDK integration and commissioning](https://github.com/josh-hemphill/instrument-components/blob/v0.4.0-alpha.4/docs/releases/0.4.0-alpha.4/INTEGRATION.md)
 
-## Install alpha.4 when published
+## Install the published preview
 
 ```sh
 cargo add instrument-driver-rigol@=0.4.0-alpha.4
 dotnet add package InstrumentComponents.Drivers.Rigol --version "[0.4.0-alpha.4]"
 ```
 
-Register the selected factories explicitly. See the [alpha.4 integration handoff](https://github.com/josh-hemphill/instrument-components/blob/latest/docs/releases/0.4.0-alpha.4/INTEGRATION.md)
-for the package versions, application checks and release evidence.
+Register the selected factories explicitly.
 
 Models and aliases are passive hints carried forward from main commit
 `5eb92b17f775d326e5a3542ee40855b156321745`: DG4102, DP832, DS1054Z, DSA815, DSA832, MSO5074.
